@@ -732,6 +732,44 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libthha",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libthha.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libdl",
+                "libc",
+                "libm",
+                "liblog",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libthha.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libdl",
+                "libc",
+                "libm",
+                "liblog",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    check_elf_files: false,
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libtneclient",
     owner: "tecno",
     strip: {
@@ -1265,32 +1303,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libthha",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libthha.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libdl",
-                "libc",
-                "libm",
-                "liblog",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -2112,10 +2124,10 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
-    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -2814,6 +2826,35 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     relative_install_path: "hw/mt6789",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "paytrigger.trustonic",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/paytrigger.trustonic.so",
+            ],
+            shared_libs: [
+                "libMcClient",
+                "libhardware",
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
 }
@@ -8137,35 +8178,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libTranMegHumanEffect",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libTranMegHumanEffect.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libTran_Log",
-                "libTranPlatHW",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libTranVideoFilter",
     owner: "tecno",
     strip: {
@@ -8212,36 +8224,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libTranPlatHW",
                 "libvideofilmeffect",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libTranVideoSupeNightYuv",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libTranVideoSupeNightYuv.so",
-            ],
-            shared_libs: [
-                "libTran_Log",
-                "libutils",
-                "libcutils",
-                "libTranPlatHW",
-                "libyuvenhance",
                 "liblog",
                 "libc++",
                 "libc",
@@ -10553,7 +10535,32 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
-    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgf_factory_test",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgf_factory_test.so",
+            ],
+            shared_libs: [
+                "libgf_hal",
+                "libcutils",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -10582,7 +10589,6 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
-    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -10617,7 +10623,6 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
-    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -13809,32 +13814,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libyuvenhance",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libyuvenhance.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libz",
-                "libm",
-                "libmediandk",
-                "libc",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libwvdrmengine",
     owner: "tecno",
     strip: {
@@ -16946,7 +16925,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libTranMegHumanEffect.mt6789",
+    name: "libTranMegHumanEffect",
     owner: "tecno",
     strip: {
         none: true,
@@ -17170,7 +17149,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libTranVideoSupeNightYuv.mt6789",
+    name: "libTranVideoSupeNightYuv",
     owner: "tecno",
     strip: {
         none: true,
@@ -17185,7 +17164,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libTranPlatHW",
-                "libyuvenhance.mt6789",
+                "libyuvenhance",
                 "liblog",
                 "libc++",
                 "libc",
@@ -23717,7 +23696,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libyuvenhance.mt6789",
+    name: "libyuvenhance",
     owner: "tecno",
     strip: {
         none: true,
@@ -26063,6 +26042,35 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.videotelephony@1.0",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.videotelephony@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -28802,6 +28810,12 @@ install_symlink {
     symlink_target: "/vendor/lib64/mt6789/libTranMagicSky.so",
 }
 
+install_symlink {
+    name: "vendor_lib64_libTranMegHumanEffect_so",
+    soc_specific: true,
+    installed_location: "lib64/libTranMegHumanEffect.so",
+    symlink_target: "/vendor/lib64/mt6789/libTranMegHumanEffect.so",
+}
 
 install_symlink {
     name: "vendor_lib64_libTranPlatHW_so",
@@ -28845,6 +28859,12 @@ install_symlink {
     symlink_target: "/vendor/lib64/mt6789/libTranSuperResolution.so",
 }
 
+install_symlink {
+    name: "vendor_lib64_libTranVideoSupeNightYuv_so",
+    soc_specific: true,
+    installed_location: "lib64/libTranVideoSupeNightYuv.so",
+    symlink_target: "/vendor/lib64/mt6789/libTranVideoSupeNightYuv.so",
+}
 
 install_symlink {
     name: "vendor_lib64_libTran_Log_so",
@@ -30155,6 +30175,12 @@ install_symlink {
     symlink_target: "/vendor/lib64/mt6789/libvainr_model.so",
 }
 
+install_symlink {
+    name: "vendor_lib64_libyuvenhance_so",
+    soc_specific: true,
+    installed_location: "lib64/libyuvenhance.so",
+    symlink_target: "/vendor/lib64/mt6789/libyuvenhance.so",
+}
 
 install_symlink {
     name: "vendor_lib64_ov8856_mipi_raw_IdxMgr_so",
@@ -30245,22 +30271,4 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so",
     symlink_target: "/vendor/lib64/mtkcam/mt6789/libmtkcam_streaminfo_plugin-p1stt.so",
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.videotelephony@1.0",
-    owner: "tecno",
-    vendor: true,
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.videotelephony@1.0.so",
-            ],
-        },
-    },
-    check_elf_files: false,
 }
