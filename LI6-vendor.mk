@@ -8,12 +8,19 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_COPY_FILES += \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.drbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/020f0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.tlbin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/031c0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/031c0000000000000000000000000000.drbin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/031c0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/031c0000000000000000000000000000.tlbin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/05060000000000000000000000000000.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05060000000000000000000000000000.tabin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/05070000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05070000000000000000000000000000.drbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/05120000000000000000000000000001.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05120000000000000000000000000001.drbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/05120000000000000000000000000001.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05120000000000000000000000000001.tlbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/06090000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/06090000000000000000000000000000.drbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/06090000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/06090000000000000000000000000000.tlbin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/06140000000000000000000000000000.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/06140000000000000000000000000000.tabin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/0706000000000000000000000000004d.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/0706000000000000000000000000004d.tlbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/07061000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07061000000000000000000000000000.tlbin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/07150000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07150000000000000000000000000000.drbin \
+    vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/07150000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07150000000000000000000000000000.tlbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/07170000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07170000000000000000000000000000.drbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/07170000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07170000000000000000000000000000.tlbin \
     vendor/tecno/LI6/proprietary/vendor/app/mcRegistry/08030000000000000000000000000000.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/08030000000000000000000000000000.tabin \
@@ -227,6 +234,7 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/LI6/proprietary/vendor/etc/init/trustonic.mc_kmsetkey_ca.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.mc_kmsetkey_ca.rc \
     vendor/tecno/LI6/proprietary/vendor/etc/init/trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.rc \
     vendor/tecno/LI6/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
+    vendor/tecno/LI6/proprietary/vendor/etc/init/vendor.goodix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.goodix.rc \
     vendor/tecno/LI6/proprietary/vendor/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc \
     vendor/tecno/LI6/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc \
     vendor/tecno/LI6/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc \
@@ -260,9 +268,10 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/LI6/proprietary/vendor/etc/virtual-spn-conf-by-efspn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efspn.xml \
     vendor/tecno/LI6/proprietary/vendor/etc/virtual-spn-conf-by-imsi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-imsi.xml \
     vendor/tecno/LI6/proprietary/vendor/etc/wfd_source_capability.csv:$(TARGET_COPY_OUT_VENDOR)/etc/wfd_source_capability.csv \
-    vendor/tecno/LI6/proprietary/vendor/firmware/WMT_SOC.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/WMT_SOC.cfg \
-	vendor/tecno/LI6/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1d_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1d_1.bin \
+    vendor/tecno/LI6/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
+    vendor/tecno/LI6/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1d_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1d_1.bin \
     vendor/tecno/LI6/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1e_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1e_1.bin \
+    vendor/tecno/LI6/proprietary/vendor/firmware/WMT_SOC.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/WMT_SOC.cfg \
     vendor/tecno/LI6/proprietary/vendor/firmware/aw8624_rtp_silk.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8624_rtp_silk.bin \
     vendor/tecno/LI6/proprietary/vendor/firmware/chipone_ts_fw_00.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/chipone_ts_fw_00.bin \
     vendor/tecno/LI6/proprietary/vendor/firmware/fm_cust.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/fm_cust.cfg \
@@ -383,6 +392,7 @@ PRODUCT_PACKAGES += \
     libmtkcutils \
     libmtkproperty \
     libmtkrillog \
+    libthha \
     libtneclient \
     libtranlog \
     libvcodec_oal \
@@ -399,7 +409,6 @@ PRODUCT_PACKAGES += \
     libmp4enc_sa.ca7 \
     librcs_interface \
     librcs_volte_core \
-    libthha \
     libvcodec_utility_plat.mt6789 \
     libvolte_core_shr \
     libvolte_xdmc_shr \
@@ -425,6 +434,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss@2.1-impl-mediatek \
     audio.primary.mediatek \
     audio.r_submix.mediatek \
+    gf_fingerprint.default \
     gps.default \
     hwcomposer.mtk_common \
     kmsetkey.trustonic \
@@ -442,6 +452,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
     vendor.mediatek.hardware.pq@2.15-impl \
     vulkan.mali \
+    paytrigger.trustonic \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.mt6789 \
     vendor.mediatek.hardware.keymaster_attestation@1.1-impl \
@@ -595,6 +606,7 @@ PRODUCT_PACKAGES += \
     libCamera_s5kjn1mipiraw_3rd_Capture_FD \
     libCamera_s5kjn1mipiraw_3rd_Capture_MFNR \
     libCamera_s5kjn1mipiraw_3rd_Preview_FD \
+    libCamera_s5kjn1mipiraw_3rd_facebook_cap \
     libCamera_s5kjn1mipiraw_3rd_facebook_prv \
     libCamera_s5kjn1mipiraw_Boken_Capture \
     libCamera_s5kjn1mipiraw_Capture_Zoom1 \
@@ -658,10 +670,8 @@ PRODUCT_PACKAGES += \
     libSQLiteModule_VER_ALL \
     libTranExtImgThread \
     libTranGoldWaterMark \
-    libTranMegHumanEffect \
     libTranVideoFilter \
     libTranVideoLuminousEffects \
-    libTranVideoSupeNightYuv \
     libTransNS \
     libTransSched \
     lib_iir \
@@ -743,6 +753,10 @@ PRODUCT_PACKAGES += \
     libformatter \
     libfsmaudio \
     libged \
+    libgf_ca \
+    libgf_factory_test \
+    libgf_hal \
+    libgoodixhwfingerprint \
     libgpu_aux \
     libgpud \
     libgralloc_extra \
@@ -854,9 +868,9 @@ PRODUCT_PACKAGES += \
     libwifi-hal-mtk \
     libwpfa \
     libwvhidl \
-    libyuvenhance \
     libwvdrmengine \
     fake_serial_yuv_IdxMgr \
+    fake_serial_yuv_tuning \
     lib3a.ae.core \
     lib3a.ae \
     lib3a.ae.stat \
@@ -879,6 +893,26 @@ PRODUCT_PACKAGES += \
     lib3a.n3d3a \
     lib3a.sensors.color \
     lib3a.sensors.flicker \
+    libCamera_fakeserialyuv_E2EHDR_Preview \
+    libCamera_fakeserialyuv_E2EHDR_Video \
+    libCamera_fakeserialyuv_Face_Capture \
+    libCamera_fakeserialyuv_Flash_Capture \
+    libCamera_fakeserialyuv_HDR_Capture \
+    libCamera_fakeserialyuv_HDR_Preview \
+    libCamera_fakeserialyuv_HDR_Reconfig_Preview \
+    libCamera_fakeserialyuv_HDR_Reconfig_Video \
+    libCamera_fakeserialyuv_HDR_Video \
+    libCamera_fakeserialyuv_N3D_Capture \
+    libCamera_fakeserialyuv_N3D_Preview \
+    libCamera_fakeserialyuv_N3D_Video \
+    libCamera_fakeserialyuv_P1_YUV \
+    libCamera_fakeserialyuv_Scene_Capture \
+    libCamera_fakeserialyuv_Scene_Capture_4cell \
+    libCamera_fakeserialyuv_Scene_Preview \
+    libCamera_fakeserialyuv_Scene_Preview_4k \
+    libCamera_fakeserialyuv_Scene_Preview_ZSD_Flash \
+    libCamera_fakeserialyuv_Video_1080 \
+    libCamera_fakeserialyuv_Video_4k \
     libCamera_ov8856mipiraw_Face_Capture \
     libCamera_ov8856mipiraw_P1_YUV \
     libCamera_ov8856mipiraw_Scene_Capture \
@@ -949,12 +983,14 @@ PRODUCT_PACKAGES += \
     libTranHumanLight \
     libTranITDFaceBeauty \
     libTranMagicSky \
+    libTranMegHumanEffect \
     libTranPlatHW \
     libTranSTPRRepair \
     libTranSTSingleBlur \
     libTranSlimBody \
     libTranSmartDetection \
     libTranSuperResolution \
+    libTranVideoSupeNightYuv \
     libTran_Log \
     libTran_mtkPowerAPI \
     libWaterMarkProc \
@@ -1041,6 +1077,7 @@ PRODUCT_PACKAGES += \
     libfeature_lmv \
     libfeature_rss \
     libfeatureiodrv_mem \
+    libgpudataproducer \
     libimageio \
     libimageio_plat_drv \
     libimageio_plat_pipe \
@@ -1140,6 +1177,7 @@ PRODUCT_PACKAGES += \
     libtranssion_bodybeauty \
     libttm_nightsight \
     libvainr_model \
+    libyuvenhance \
     ov8856_mipi_raw_IdxMgr \
     ov8856_mipi_raw_tuning \
     pblcov8856_mipi_raw_IdxMgr \
@@ -1208,6 +1246,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.7 \
     vendor.mediatek.hardware.pq@2.8 \
     vendor.mediatek.hardware.pq@2.9 \
+    vendor.mediatek.hardware.videotelephony@1.0 \
     vendor.transsion.hardware.tne.tneengine@1.0 \
     vendor.transsion.hardware.trancam.trancamserver@1.0 \
     vendor.transsion.performance.sched@1.0 \
@@ -1306,6 +1345,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_sensors_mt6789_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
     vendor_lib64_fake_serial_yuv_IdxMgr_so \
+    vendor_lib64_fake_serial_yuv_tuning_so \
     vendor_lib64_lib3a_ae_core_so \
     vendor_lib64_lib3a_ae_so \
     vendor_lib64_lib3a_ae_stat_so \
@@ -1328,6 +1368,74 @@ PRODUCT_PACKAGES += \
     vendor_lib64_lib3a_n3d3a_so \
     vendor_lib64_lib3a_sensors_color_so \
     vendor_lib64_lib3a_sensors_flicker_so \
+    vendor_lib64_libCamera_fakeserialyuv_E2EHDR_Preview_so \
+    vendor_lib64_libCamera_fakeserialyuv_E2EHDR_Video_so \
+    vendor_lib64_libCamera_fakeserialyuv_Face_Capture_so \
+    vendor_lib64_libCamera_fakeserialyuv_Flash_Capture_so \
+    vendor_lib64_libCamera_fakeserialyuv_HDR_Capture_so \
+    vendor_lib64_libCamera_fakeserialyuv_HDR_Preview_so \
+    vendor_lib64_libCamera_fakeserialyuv_HDR_Reconfig_Preview_so \
+    vendor_lib64_libCamera_fakeserialyuv_HDR_Reconfig_Video_so \
+    vendor_lib64_libCamera_fakeserialyuv_HDR_Video_so \
+    vendor_lib64_libCamera_fakeserialyuv_N3D_Capture_so \
+    vendor_lib64_libCamera_fakeserialyuv_N3D_Preview_so \
+    vendor_lib64_libCamera_fakeserialyuv_N3D_Video_so \
+    vendor_lib64_libCamera_fakeserialyuv_P1_YUV_so \
+    vendor_lib64_libCamera_fakeserialyuv_Scene_Capture_so \
+    vendor_lib64_libCamera_fakeserialyuv_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_fakeserialyuv_Scene_Preview_so \
+    vendor_lib64_libCamera_fakeserialyuv_Scene_Preview_4k_so \
+    vendor_lib64_libCamera_fakeserialyuv_Scene_Preview_ZSD_Flash_so \
+    vendor_lib64_libCamera_fakeserialyuv_Video_1080_so \
+    vendor_lib64_libCamera_fakeserialyuv_Video_4k_so \
+    vendor_lib64_libCamera_ov8856mipiraw_Face_Capture_so \
+    vendor_lib64_libCamera_ov8856mipiraw_P1_YUV_so \
+    vendor_lib64_libCamera_ov8856mipiraw_Scene_Capture_so \
+    vendor_lib64_libCamera_ov8856mipiraw_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_ov8856mipiraw_Scene_Preview_so \
+    vendor_lib64_libCamera_ov8856mipiraw_Video_1080_so \
+    vendor_lib64_libCamera_ov8856mipiraw_Zoom_Capture_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_Face_Capture_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_P1_YUV_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_Scene_Capture_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_Scene_Preview_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_Video_1080_so \
+    vendor_lib64_libCamera_pblcov8856mipiraw_Zoom_Capture_so \
+    vendor_lib64_libCamera_pblcs5kjn1mipiraw_Face_Capture_so \
+    vendor_lib64_libCamera_pblcs5kjn1mipiraw_Flash_Capture_so \
+    vendor_lib64_libCamera_pblcs5kjn1mipiraw_Scene_Capture_so \
+    vendor_lib64_libCamera_pblcs5kjn1mipiraw_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_pblcs5kjn1mipiraw_Scene_Preview_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_E2EHDR_Preview_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_E2EHDR_Video_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Face_Capture_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Flash_Capture_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_HDR_Capture_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_HDR_Preview_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_HDR_Reconfig_Preview_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_HDR_Reconfig_Video_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_HDR_Video_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_N3D_Capture_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_N3D_Preview_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_N3D_Video_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_P1_YUV_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Scene_Capture_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Scene_Preview_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Scene_Preview_4k_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Scene_Preview_ZSD_Flash_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Video_1080_so \
+    vendor_lib64_libCamera_pbroov8856mipiraw_Video_4k_so \
+    vendor_lib64_libCamera_pbros5kjn1mipiraw_Flash_Capture_so \
+    vendor_lib64_libCamera_pbros5kjn1mipiraw_Scene_Capture_so \
+    vendor_lib64_libCamera_pbros5kjn1mipiraw_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_pbros5kjn1mipiraw_Scene_Preview_so \
+    vendor_lib64_libCamera_s5kjn1mipiraw_Face_Capture_so \
+    vendor_lib64_libCamera_s5kjn1mipiraw_Flash_Capture_so \
+    vendor_lib64_libCamera_s5kjn1mipiraw_Scene_Capture_so \
+    vendor_lib64_libCamera_s5kjn1mipiraw_Scene_Capture_4cell_so \
+    vendor_lib64_libCamera_s5kjn1mipiraw_Scene_Preview_so \
     vendor_lib64_libDR_so \
     vendor_lib64_libImageEval_so \
     vendor_lib64_libSonyIMX230PdafLibrary_so \
@@ -1350,12 +1458,14 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libTranHumanLight_so \
     vendor_lib64_libTranITDFaceBeauty_so \
     vendor_lib64_libTranMagicSky_so \
+    vendor_lib64_libTranMegHumanEffect_so \
     vendor_lib64_libTranPlatHW_so \
     vendor_lib64_libTranSTPRRepair_so \
     vendor_lib64_libTranSTSingleBlur_so \
     vendor_lib64_libTranSlimBody_so \
     vendor_lib64_libTranSmartDetection_so \
     vendor_lib64_libTranSuperResolution_so \
+    vendor_lib64_libTranVideoSupeNightYuv_so \
     vendor_lib64_libTran_Log_so \
     vendor_lib64_libTran_mtkPowerAPI_so \
     vendor_lib64_libWaterMarkProc_so \
@@ -1442,6 +1552,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libfeature_lmv_so \
     vendor_lib64_libfeature_rss_so \
     vendor_lib64_libfeatureiodrv_mem_so \
+    vendor_lib64_libgpudataproducer_so \
     vendor_lib64_libimageio_so \
     vendor_lib64_libimageio_plat_drv_so \
     vendor_lib64_libimageio_plat_pipe_so \
@@ -1542,4 +1653,17 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libtranssion_bodybeauty_so \
     vendor_lib64_libttm_nightsight_so \
     vendor_lib64_libvainr_model_so \
+    vendor_lib64_libyuvenhance_so \
+    vendor_lib64_ov8856_mipi_raw_IdxMgr_so \
+    vendor_lib64_ov8856_mipi_raw_tuning_so \
+    vendor_lib64_pblcov8856_mipi_raw_IdxMgr_so \
+    vendor_lib64_pblcov8856_mipi_raw_tuning_so \
+    vendor_lib64_pblcs5kjn1_mipi_raw_IdxMgr_so \
+    vendor_lib64_pblcs5kjn1_mipi_raw_tuning_so \
+    vendor_lib64_pbroov8856_mipi_raw_IdxMgr_so \
+    vendor_lib64_pbroov8856_mipi_raw_tuning_so \
+    vendor_lib64_pbros5kjn1_mipi_raw_IdxMgr_so \
+    vendor_lib64_pbros5kjn1_mipi_raw_tuning_so \
+    vendor_lib64_s5kjn1_mipi_raw_IdxMgr_so \
+    vendor_lib64_s5kjn1_mipi_raw_tuning_so \
     vendor_lib64_mtkcam_libmtkcam_streaminfo_plugin-p1stt_so
