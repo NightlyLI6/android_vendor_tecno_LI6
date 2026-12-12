@@ -432,7 +432,6 @@ PRODUCT_PACKAGES += \
     libGLES_mali \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
-    audio.primary.mediatek \
     audio.r_submix.mediatek \
     gf_fingerprint.default \
     gps.default \
